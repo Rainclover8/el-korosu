@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>El Korosu: ellerinle çal, sesin koro olsun</title><meta name="description" content="Parmak sayısıyla akor çal, şarkı söyle, sesin üç kişilik koro olsun. Dikey videoyu indir, paylaş.">
+<link rel="icon" href="data:,"><link rel="stylesheet" href="stil.css"></head><body>
+<main><div id="sahne"><canvas id="c" width="720" height="1280" aria-label="Kamera görüntüsü ve teller"></canvas><video id="v" playsinline muted hidden></video>
+<div id="giris"><h1>El Korosu</h1><p>Sol tarafta parmak sayın akoru seçer. Sağ elini kaldırdıkça ses açılır. Şarkı söylersen sesin koro olur.</p><button id="kamera" class="ana">Kamerayla başla</button><button id="tus">Klavyeyle dene</button><small>Görüntün ve sesin cihazından çıkmaz.</small></div></div>
+<section id="panel"><p id="durum" role="status">Başlamak için bir seçenek seç.</p>
+<div id="akorlar" aria-label="Akorlar"></div>
+<label>Akor takımı <select id="takim"></select></label>
+<div class="d"><button id="koro" aria-pressed="false">Koroyu aç (mikrofon)</button><button id="kayit" class="kay">Video kaydet</button></div>
+<label>Birlikte çal <select id="sarki"></select></label><button id="basla">Şarkıyı başlat</button><a id="indir" hidden>Videoyu indir</a>
+<p class="k">Koro için kulaklık tak. Hoparlör sesi mikrofona geri dönebilir.</p></section></main>
+<script type="module" src="app.js"></script></body></html>
